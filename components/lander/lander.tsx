@@ -1,6 +1,8 @@
 "use client"
 
 import { useEffect, useRef } from "react";
+import { Button } from "../ui/button";
+import Link from "next/link";
 
 export default function Lander() {
     const heroRef = useRef<HTMLDivElement>(null);
@@ -58,9 +60,9 @@ export default function Lander() {
 
                     {/* Clean CTA */}
                     <div className="mt-8">
-                        <button className="px-8 py-4 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-lg rounded-lg shadow-lg transition-colors duration-200 hover:shadow-xl">
+                        <Button className="px-8 py-4 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold text-lg rounded-lg shadow-lg transition-colors duration-200 hover:shadow-xl">
                             Get Started Free
-                        </button>
+                        </Button>
                         <p className="text-muted-foreground text-sm mt-3">No credit card required</p>
                     </div>
                 </section>
@@ -124,13 +126,11 @@ export default function Lander() {
                     </div>
 
                     <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                        <button className="px-8 py-3 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold rounded-lg shadow-lg transition-colors duration-200">
-                            Start Free Trial
-                        </button>
-
-                        <button className="px-8 py-3 border border-border text-foreground font-semibold rounded-lg hover:bg-muted transition-colors duration-200">
-                            View Demo
-                        </button>
+                        <Link href="/signup">
+                            <Button className="px-8 py-3 bg-primary hover:bg-primary/90 text-primary-foreground font-semibold rounded-lg shadow-lg transition-colors duration-200">
+                                Create an Account
+                            </Button>
+                        </Link>
                     </div>
 
                     <div className="flex flex-wrap justify-center gap-6 text-sm text-muted-foreground mt-6">

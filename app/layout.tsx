@@ -32,11 +32,12 @@ export default function RootLayout({
     <html lang="en">
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        suppressHydrationWarning={true}
       >
         <SpeedInsights />
         <ReactQueryWrapper>
           <Toaster position="top-center" />
-          <main>{children}</main>
+          {children}
         </ReactQueryWrapper>
       </body>
     </html>
